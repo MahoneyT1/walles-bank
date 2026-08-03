@@ -1,6 +1,7 @@
-/**
- * Supabase migration for profiles table
- */
+--Supabase migration for profiles table
+
+-- Create the schema if it doesn't exist
+create schema if not exists Profile;
 
 create table if not exists Profile.profiles (
     id uuid primary key references auth.users(id) on delete cascade,

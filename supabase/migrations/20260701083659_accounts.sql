@@ -1,6 +1,7 @@
-/**
- * Supabase migration for accounts table
- */
+--Supabase migration for accounts table
+
+-- create account schema if not exist
+create schema if not exists Account;
 
 create table if not exists Account.accounts (
     id uuid primary key default gen_random_uuid(),
